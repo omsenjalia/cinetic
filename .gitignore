@@ -21,3 +21,8 @@ _drafts/
 /*-[0-9][0-9][0-9].png
 /cinetic-studio.zip
 /cinetic-studio.skill
+
+# Local source media, render intermediates and final outputs (not distributable via git)
+/footage/
+/work/
+/output/
